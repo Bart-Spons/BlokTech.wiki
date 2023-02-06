@@ -1,8 +1,0 @@
-Welcome to the BlockTech wiki!
-
-Technical research
-Concept
-Job stories
-Requirements
-
--
