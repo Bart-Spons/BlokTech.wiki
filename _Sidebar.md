@@ -24,5 +24,5 @@
 
 ## Meta | 
 * [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
+* [Process](https://github.com/Bart-Spons/BlockTech/wiki/Process)
 * [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
