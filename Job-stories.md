@@ -23,11 +23,11 @@ Idee 5
 
 **Gekozen idee: 1**
 
-Als ik niet genoeg spelers in mijn team heb, dan ga ik vervanging zoeken. Zodat de wedstrijd toch kan doorgaan.
+**Als** ik niet genoeg spelers in mijn team heb, _dan_ ga ik vervanging zoeken. `Zodat` de wedstrijd toch kan doorgaan.
 
-Als = situatie 
+**Als** = situatie 
 
-Dan = motivatie 
+_Dan_ = motivatie 
 
-Zodat = verwachte uitkomst
+`Zodat` = verwachte uitkomst
 
