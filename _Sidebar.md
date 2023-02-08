@@ -2,7 +2,7 @@
 * [Idea & Concept](https://github.com/Bart-Spons/BlockTech/wiki/Idea-&-Concept)
 * [Target Audience](https://github.com/Bart-Spons/BlockTech/wiki/Target-audience)
 * [Job Stories](https://github.com/Bart-Spons/BlockTech/wiki/Job-stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
+* [Requirements](https://github.com/Bart-Spons/BlockTech/wiki/Requirements)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
 * [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
