@@ -27,8 +27,20 @@ Na: Om er zo voor te zorgen dat we samen kunnen gaan.
 
 ### Idee 4
 
+Voor: Je wil naar een concert gaan met iemand maar je bent alleen.
+
+Tijdens: Je gaat mensen zoeken met dezelfde muzieksmaak.
+
+Na: Kom in contact met elkaar en ga samen naar een concert.
+
 
 ### Idee 5
+
+Voor: Je wilt een leesclub beginnen met boeken van Stephen King.
+
+Tijdens: Je zoekt mensen die boeken lezen van dezelfde schrijver.
+
+Na: Je komt in contact met deze mensen en gaat hun ontmoeten.
 
 
 
