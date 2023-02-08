@@ -21,7 +21,7 @@ Idee 4
 Idee 5
 
 
-Gekozen idee: 1
+**Gekozen idee: 1**
 
 Als ik niet genoeg spelers in mijn team heb, dan ga ik vervanging zoeken. Zodat de wedstrijd toch kan doorgaan.
 
